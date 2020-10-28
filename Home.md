@@ -9,11 +9,11 @@ To use dnsmasq instead of NetworkManager for DNS
 
 1. `/etc/NetworkManager/NetworkManager.conf` line `dns=none` is added.
 
-`
+```
 [main]
 dns=none
 
-`
+```
 2. Restart NetworkManager
 
 `
