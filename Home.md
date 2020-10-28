@@ -16,17 +16,18 @@ dns=none
 ```
 2. Restart NetworkManager
 
-`
+```
 systemctl restart NetworkManager
-`
+```
+
 3. `/etc/resolv.conf`
 
-`
+```
 nameserver 127.0.0.1
 search modem localdomain
 nameserver 192.168.0.1
 nameserver 2001:8003:7841:3000::1
-`
+```
 
 
 
